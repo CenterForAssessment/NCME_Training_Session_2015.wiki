@@ -1,1 +1,1 @@
-Welcome to the NCME_Training_Session_2015 wiki!
+Welcome to the NCME Training Session 2015 wiki!
